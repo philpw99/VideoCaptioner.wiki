@@ -9,5 +9,6 @@
 7. 安装这个服务器需要的部件 `pip install flask jsonify torch faster_whisper`
 8. 编辑主要文件 "api-server.py"，把其中的两个 "tiny.en" 换成 "large-v2"
 9. 现在就可以跑 `python api_server.py` 你应该会看到它自动下载whisper模型并且聆听端口2638
+10. 然后在VideoCaptioner里面把 转录模型 设为 WhisperAPI，然后BaseUrl 是 http://localhost:2638/v1 ，API KEY 随意无所谓。
 
 现在你就可以让VideoCaptioner使用这个本地的Whisper来转录了。
