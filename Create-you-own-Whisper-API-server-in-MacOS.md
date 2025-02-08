@@ -11,6 +11,7 @@ Here is one example to do such:
 6. Activate this environment by command `./venv/Scripts/activate`
 7. Install necessary components `pip install flask jsonify torch faster_whisper`
 8. Edit the main file `api-server.py` and replace the "tiny.en" to "large_v2"
-9. Now run `python api_server.py` You should see the program download the model and start listening on port 2638
+9. Run `python api_server.py` You should see the program download the model and start listening on port 2638
+10. You need to set transcribe model inside VideoCaptioner to "Whisper API", Url is "http://localhost:2638/v1" API key can be anything.
 
 Now you can set VideoCaptioner to use this local Whisper Server for voice transcribing.
