@@ -14,34 +14,34 @@ After you click on it, it should come up with a screen like this:
 
 Now you can enter the commands line by line.
 
-First job is to install HomeBrew itself:
+First job is to install HomeBrew itself:<br>
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
-It will ask you about your Mac account password, input it and hit enter.
-Then it will give you the last chance to quit. Hit enter again.
-A lot of stuff will come up on the screen. After that HomeBrew is installed.
-Next type the following commands one line at a time:
+It will ask you about your Mac account password, input it and hit enter.<br>
+Then it will give you the last chance to quit. Hit enter again.<br>
+A lot of stuff will come up on the screen. After that HomeBrew is installed.<br>
+Next type the following commands one line at a time:<br>
+<br>
+`brew install aria2`<br>
+`brew install git`<br>
+`brew install python@3.12`<br>
+`brew install ffmpeg`<br>
+`brew install whisper-cpp`<br>
 
-`brew install aria2`
-`brew install git`
-`brew install python@3.12`
-`brew install ffmpeg`
-`brew install whisper-cpp`
+When the above 5 all installed, you can type in:<br>
+<br>
+`cd Desktop`<br>
+`git clone https://github.com/WEIFENG2333/VideoCaptioner.git`<br>
+`cd VideoCaptioner`<br>
+`python3 -m venv venv`<br>
+`source venv/bin/activate`<br>
+`pip3 install -r requirement.txt`<br>
 
-When the above 5 all installed, you can type in:
+Once again, a lot of stuff will come up. When that all finishes, you can type the following to create a "run.commmand" file:<br>
+`echo "cd Desktop/VideoCaptioner&&source venv/bin/activate&&python3 main.py" > run.command`<br>
+`chmod 755 run.command`<br>
 
-`cd Desktop`
-`git clone https://github.com/WEIFENG2333/VideoCaptioner.git`
-`cd VideoCaptioner`
-`python3 -m venv venv`
-`source venv/bin/activate`
-`pip3 install -r requirement.txt`
-
-Once again, a lot of stuff will come up. When that all finishes, you can type the following to create a "run.commmand" file:
-`echo "cd Desktop/VideoCaptioner&&source venv/bin/activate&&python3 main.py" > run.command`
-`chmod 755 run.command`
-
-And the whole job is finished! Well Done ! 
+And the whole job is finished! Well Done ! <br>
 Whenever you need to run VideoCaptioner, doubleclick on the "VideoCaptioner" folder on the desktop, and run the "run.command".
 
 The voice transcribing so far whisper-cpp and WhisperAPI are the choice. FasterWhisper is only available for Intel Macs.
