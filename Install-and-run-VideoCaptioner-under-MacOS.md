@@ -50,3 +50,7 @@ The recommended models for transcribing is large-v2, also if the audio is in Eng
 Yeah, I admit that Whisper-CPP tends to be buggy, but it has great speed in M series MacBooks.
 
 Now I found a way to run Whisper-CPP better, maybe it won't freeze so often. 😄 
+
+Also you can easily update to the latest version by typing:
+`cd Desktop\VideoCaptioner`
+`git pull https://github.com/philpw99/VideoCaptioner.git`
