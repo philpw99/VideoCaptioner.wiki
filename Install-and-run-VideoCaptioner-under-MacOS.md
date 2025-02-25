@@ -31,14 +31,15 @@ Next type the following commands one line at a time:<br>
 When the above 5 all installed, you can type in:<br>
 <br>
 `cd Desktop`<br>
-`git clone https://github.com/WEIFENG2333/VideoCaptioner.git`<br>
+`git clone https://github.com/philpw99/VideoCaptioner.git`<br>
 `cd VideoCaptioner`<br>
 `python3 -m venv venv`<br>
 `source venv/bin/activate`<br>
-`pip3 install -r requirement.txt`<br>
+`cd source`
+`pip3 install -r requirements.txt`<br>
 
 Once again, a lot of stuff will come up. When that all finishes, you can type the following to create a "run.commmand" file:<br>
-`echo "cd Desktop/VideoCaptioner&&source venv/bin/activate&&python3 main.py" > run.command`<br>
+`echo "cd Desktop/VideoCaptioner&&source venv/bin/activate&&cd source&&python3 main.py" > run.command`<br>
 `chmod 755 run.command`<br>
 
 And the whole job is finished! Well Done ! <br>
