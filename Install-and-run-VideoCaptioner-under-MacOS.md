@@ -35,7 +35,7 @@ When the above 5 all installed, you can type in:<br>
 `cd VideoCaptioner`<br>
 `python3 -m venv venv`<br>
 `source venv/bin/activate`<br>
-`cd source`
+`cd source`<br>
 `pip3 install -r requirements.txt`<br>
 
 Once again, a lot of stuff will come up. When that all finishes, you can type the following to create a "run.commmand" file:<br>
