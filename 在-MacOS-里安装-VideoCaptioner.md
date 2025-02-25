@@ -32,9 +32,10 @@
 `cd VideoCaptioner`<br>
 `python3 -m venv venv`<br>
 `source venv/bin/activate`<br>
+`cd source`<br>
 `pip3 install -r requirement.txt`<br>
 接着又是一大堆东西安装下来，结束后，打以下命令建立一个 run.command 文件：<br>
-`echo "cd Desktop/VideoCaptioner&&source venv/bin/activate&&python3 main.py" > run.command`<br>
+`echo "cd Desktop/VideoCaptioner&&source venv/bin/activate&&cd source&&python3 main.py" > run.command`<br>
 `chmod 755 run.command`<br>
 
 然后整个安装就大工告成了。需要跑 VideoCaptioner 的话，就进入桌面的VideoCaptioner文件夹，然后跑 run.command 就好。<br>
