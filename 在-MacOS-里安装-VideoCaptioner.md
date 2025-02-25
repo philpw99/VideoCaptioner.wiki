@@ -41,3 +41,7 @@
 然后整个安装就大工告成了。需要跑 VideoCaptioner 的话，就进入桌面的VideoCaptioner文件夹，然后跑 run.command 就好。<br>
 接下来在配置时，记得语音转录要用 whisper-cpp ，然后下载其large-v2的模型，英语视频的用large-v3-turbo的比较快。<br>
 Whisper-CPP 纵有一些毛病，但速度还是不错的，更难得的是它可以在 Intel Mac 跑，也可以在 M1 Mac 上面跑。<br>
+
+软件的更新很简单，不用重新下载什么，打入如下命令就可：
+`cd Desktop\VideoCaptioner`
+`git pull https://github.com/philpw99/VideoCaptioner.git`
