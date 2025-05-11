@@ -24,7 +24,6 @@ git clone https://github.com/philpw99/VideoCaptioner.git
 最好把[ ffmpeg ](https://ffmpeg.org/download.html)也安装了，虽然程序可以自动下载并安装一个副本到bin里面。<br>
 现在在刚才的命令行下面测试一下这些命令在 bin 里面是否有效
 ```
-aria2c
 7z
 ffmpeg
 ```
