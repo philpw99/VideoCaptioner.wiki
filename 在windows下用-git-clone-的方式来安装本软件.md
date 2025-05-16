@@ -1,6 +1,8 @@
 一般的用户可以下载程序包，可以尽快地上手，但这对老用户不大友好，因为下载后需要覆盖原来的文件，而且当程序里面需要一些小修改时就难以做到。
 使用 git clone 的方式来安装，第一次会有点困难，但以后要升级就相对容易了，打个 git pull 的命令就完成升级。
 
+（ 以下所说的“命令行”，是指 Windows 本身自带的 command prompt 或者 powershell ，使用其它的终端工具，如 bash 等会出错。）
+
 首先，需要下载和安装[ git for windows ](https://git-scm.com/downloads/win) ，下载后进入命令行，打一下 `git` 看看能不能跑。<br>
 同时也要安装[ python3 ](https://www.python.org/downloads/windows/)，目前最新版是3.14，不过我的所有测试都是在3.12版本运行通过的。
 
