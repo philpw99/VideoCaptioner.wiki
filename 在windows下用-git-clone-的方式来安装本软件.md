@@ -23,10 +23,12 @@ git clone https://github.com/philpw99/VideoCaptioner.git
 `pip install -r requirements.txt`<br>
 然后需要安装[ 7zip ](7-zip.org)，把里面的 7z.exe 和 7z.dll 复制到 `source\resource\bin` 这个目录里面去<br>
 如果没有 `bin` 这个目录就建立它<br>
+再下载[aria2](https://github.com/aria2/aria2/releases/)，把 aria2c.exe 也放进 bin 里面去。
 最好把[ ffmpeg ](https://ffmpeg.org/download.html)也安装了，虽然程序可以自动下载并安装一个副本到bin里面。<br>
 现在在刚才的命令行下面测试一下这些命令在 bin 里面是否有效
 ```
 7z
+aria2c
 ffmpeg
 ```
 如果这些命令都可以跑的话，那么就可以回去刚才的source目录，双击 run.bat 来跑我的 VideoCaptioner 分支了。
